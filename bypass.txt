@@ -346,3 +346,17 @@ us-east-oh.iracing.com
 us-west.iracing.com
 jp-tok.iracing.com
 br-sao.iracing.com
+grindr.com
+www.grindr.com
+grindr.mobi
+grindr.io
+grindr.gay
+web.grindr.com
+chat.grindr.com
+chat-internal.grindr.com
+presence.grindr.com
+cdns.grindr.com
+gaymoji.grindr.com
+captcha-prod.grindr.com
+admin.grindr.com
+reporting-portal.grindr.com
