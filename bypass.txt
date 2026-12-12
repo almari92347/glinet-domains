@@ -13,9 +13,6 @@ monzo.com
 monzo.bank
 monzo.statuspage.io
 api.sta.monzo-alt.net
-capitalone.co.uk
-capitalone.com
-capitalone-ukeu.apps-imiconnect.io
 klarna.com
 klarna.net
 assets.klarnacdn.net
@@ -40,8 +37,6 @@ pub-c1-b7-thdow-bbc.live.bidi.net.uk
 nhs.uk
 nhsapp.service.nhs.uk
 nhslogin.nhs.uk
-clearscore.com
-clearscore.io
 creditkarma.co.uk
 creditkarma.com
 sainsburys.co.uk
@@ -86,11 +81,6 @@ apis.consumers.dpdgroup.co.uk
 yodel.co.uk
 abelandcole.co.uk
 gumtree.com
-cex.co.uk
-search.webuy.io
-uk.static.webuy.com
-oauth2.cex.uk.webuy.io
-wss2.cex.uk.webuy.io
 edfenergy.com
 api.edfgb-kraken.energy
 tfl.gov.uk
