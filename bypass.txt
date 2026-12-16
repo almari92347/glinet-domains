@@ -353,3 +353,15 @@ element14.com
 www.element14.com
 newark.com
 www.newark.com
+real-debrid.com
+www.real-debrid.com
+real-debrid.fr
+www.real-debrid.fr
+api.real-debrid.com
+auth.real-debrid.com
+account.real-debrid.com
+www.real-debrid.com
+forum.real-debrid.com
+help.real-debrid.com
+app.real-debrid.com
+www.real-debrid.fr
