@@ -420,3 +420,4 @@ account.riotgames.com
 playruneterra.com
 teamfighttactics.leagueoflegends.com
 2xko.riotgames.com
+account.riotgames.com
