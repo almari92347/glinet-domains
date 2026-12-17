@@ -416,6 +416,7 @@ am-a.akamaihd.net
 oembed.leagueoflegends.com
 lol.secure.dyn.riotcdn.net
 prod02.kaxsdc.com
+account.riotgames.com
 playruneterra.com
 teamfighttactics.leagueoflegends.com
 2xko.riotgames.com
