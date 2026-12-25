@@ -42,8 +42,6 @@ raider-api.chopchopapp.co.uk
 groceries.sainsburys.co.uk
 clearscore.com
 clearscore.io
-argos.co.uk
-media.4rgos.it
 habitat.co.uk
 nectar.com
 tesco.com
@@ -77,8 +75,6 @@ dpd.co.uk
 dpd.com
 apis.consumers.dpdgroup.co.uk
 yodel.co.uk
-abelandcole.co.uk
-gumtree.com
 edfenergy.com
 api.edfgb-kraken.energy
 tfl.gov.uk
