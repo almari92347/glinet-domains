@@ -44,10 +44,6 @@ clearscore.com
 clearscore.io
 habitat.co.uk
 nectar.com
-tesco.com
-tesco.co.uk
-tescobank.com
-clubcard.tesco.com
 pub-c4-b5-thdow-bbc.live.bidi.net.uk
 pub-c2-b6-thdow-bbc.live.bidi.net.uk
 emp.bbci.co.uk
@@ -154,11 +150,6 @@ parcels.royalmail.com
 addressnow.royalmail.com
 app.e.royalmail.com
 images.e.royalmail.com
-rover.com
-www.rover.com
-support.rover.com
-rover-indexers-1821576201.us-west-2.elb.amazonaws.com
-rover.sjv.io
 keychron.com
 www.keychron.com
 launcher.keychron.com
