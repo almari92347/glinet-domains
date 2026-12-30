@@ -288,3 +288,10 @@ account.riotgames.com
 emulation.gametechwiki.com
 gametechwiki.com
 www.gametechwiki.com
+cpc.farnell.com
+www.cpc.farnell.com
+cpc.co.uk
+www.cpc.co.uk
+farnell.com
+www.farnell.com
+uk.farnell.com
